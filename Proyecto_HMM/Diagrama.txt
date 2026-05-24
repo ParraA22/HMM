@@ -1,0 +1,19 @@
+
+DIAGRAMA UML
+
+Representa la arquitectura del sistema desarrollado para implementar un Modelo Oculto de Markov (HMM) utilizando Python y Flask.
+El objetivo principal del sistema es calcular la probabilidad de una secuencia de observaciones mediante el algoritmo Forward, 
+uno de los algoritmos fundamentales en los modelos probabilísticos de Markov.
+
+La clase principal del sistema es HiddenMarkovModel, la cual contiene los atributos necesarios para representar el modelo matemático. 
+Entre estos atributos se encuentran los estados ocultos, las observaciones, las probabilidades de transición, las probabilidades de emisión y las probabilidades iniciales.
+Estos elementos permiten modelar el comportamiento probabilístico del sistema y realizar cálculos sobre secuencias observadas.
+
+Dentro de esta clase se encuentra el método forward(), encargado de ejecutar el algoritmo Forward.
+Este método analiza una secuencia de observaciones y calcula la probabilidad total de que dicha secuencia ocurra dentro del modelo definido.
+
+El diagrama también muestra la interacción con la aplicación Flask.
+La clase Flask App representa la capa web del sistema y permite que el usuario interactúe con el modelo desde un navegador.
+La ruta principal recibe la solicitud del usuario, llama al modelo HMM y renderiza los resultados dinámicamente en la interfaz web desarrollada con HTML y Bootstrap.
+
+La separación entre la lógica matemática y la interfaz web permite que el sistema sea modular, organizado, escalable y fácil de mantener.
